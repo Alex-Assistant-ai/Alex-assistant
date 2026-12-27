@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex - Voice Assistant for Windows</title>
+  <meta name="description" content="Alex is a local voice assistant for Windows: control your PC by voice, neural voices, Yandex Music, timers, alarms, weather and answers to questions.">
+  <meta name="theme-color" content="#060f1c">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Alex - home">
+        <img src="../assets/logo.png" alt="">
+        <span>ALEX</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#download">Download</a>
+        <a href="#support">Support</a>
+        <a data-releases href="https://github.com/" target="_blank" rel="noopener">Releases</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language">
+          <a href="../index.html" lang="ru">RU</a>
+          <a class="is-active" href="index.html" lang="en">EN</a>
+        </div>
+        <a class="btn btn-primary btn-sm" data-download href="#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+          Download
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Voice assistant for Windows</div>
+          <h1>Alex: your PC <span class="grad-text">listens to your voice</span></h1>
+          <p class="hero-lead">
+            Control volume, apps, music, timers and alarms with your voice.
+            Ask about weather, exchange rates or general questions - Alex will find the answer and read it aloud.
+            Speech recognition runs locally on your PC.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-download href="#download">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+              Download for Windows
+            </a>
+            <a class="btn btn-ghost" href="#features">Explore features</a>
+          </div>
+          <div class="hero-note">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Windows 10/11, 64-bit</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Single Alex.exe file</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Russian voice commands</span>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>187</b><span>voice commands</span></div>
+            <div class="stat"><b>11</b><span>neural voices</span></div>
+            <div class="stat"><b>24/7</b><span>runs in the tray</span></div>
+            <div class="stat"><b>$0</b><span>to get started</span></div>
+          </div>
+        </div>
+
+        <div class="preview-wrap" aria-hidden="true">
+          <div class="preview-glow"></div>
+          <div class="app-preview">
+            <div class="window-bar"><i></i><i></i><i></i><span class="window-title">Alex - voice assistant</span></div>
+            <div class="preview-body">
+              <div class="assistant-orb">
+                <div class="orb-ring"><img src="../assets/logo.png" alt=""></div>
+                <div>
+                  <b>Alex</b>
+                  <span>Listening and ready to help</span>
+                </div>
+                <div class="voice-bars"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="chat-line chat-user">Alex, shuffle my favourite playlist</div>
+              <div class="chat-line chat-ai">Starting your playlist in shuffle mode. <b>Right away, sir.</b></div>
+              <div class="preview-chips">
+                <span class="chip">volume to 50%</span>
+                <span class="chip">set a timer for 10 minutes</span>
+                <span class="chip">what's the weather</span>
+                <span class="chip">open Telegram</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker">Features</div>
+          <h2>An assistant that lives on your computer</h2>
+          <p>No clutter and no complicated setup: launch it, say a command, get things done.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></div>
+            <h3>Voice control</h3>
+            <p>Volume, power, windows, apps, clipboard and more - just one phrase away. You can choose how to address it: “Alex” or the name of the selected voice.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 2.9 7.9 7 10 4.1-2.1 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Local speech recognition</h3>
+            <p>Russian speech is recognised right on your PC with the Vosk model. Voice commands do not need to leave your computer.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v2M8 8v9M12 4v16M16 8v9M20 12v2"/></svg></div>
+            <h3>Natural neural voices</h3>
+            <p>Choose from 11 voices: male, female and anime-style. Alex speaks replies aloud using your selected voice, volume and speed.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/></svg></div>
+            <h3>Yandex Music</h3>
+            <p>Play your favourite playlist, search for tracks, like songs and adjust music volume by voice without switching to the player window.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></div>
+            <h3>Answers and search</h3>
+            <p>Weather, exchange rates, current time, facts and web answers. Alex finds the answer and reads it aloud, briefly or in detail.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Timers and alarms</h3>
+            <p>Set a timer, alarm or stopwatch by voice. Alex will remind you, wake you up and pause music at the right time.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2.5 2.5 0 0 0 0-5H12a2 2 0 0 1 0-4h3.5A5.5 5.5 0 0 0 21 6.5C19 4.3 15.8 3 12 3Z"/><circle cx="7.5" cy="10" r=".8"/><circle cx="10" cy="7" r=".8"/><circle cx="15" cy="7.2" r=".8"/></svg></div>
+            <h3>Themes and looks</h3>
+            <p>Dark and light modes, 9 wallpapers, accent colours, button styles and 30/60/120 FPS animation smoothness. Make the interface yours.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></div>
+            <h3>Command journal</h3>
+            <p>A searchable history of requests, answers and actions with filters. Easily see what you said and what Alex did.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></div>
+            <h3>Always in the background</h3>
+            <p>Alex lives in the system tray and starts with Windows. Push-to-talk hotkey plus weather, currency and clock widgets are always at hand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker">How it works</div>
+          <h2>Three steps to your first “Alex, hello”</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">1</div>
+            <h3>Download Alex.exe</h3>
+            <p>A single executable for Windows 10/11 (64-bit). No installation required: launch it and sign in.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">2</div>
+            <h3>Allow microphone access</h3>
+            <p>Pick a voice and grant microphone access. Alex loads the speech recognition model and starts listening.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">3</div>
+            <h3>Speak</h3>
+            <p>Try: “Alex, volume 50”, “Alex, play my music”, “Alex, set a timer for 10 minutes”. Russian voice commands are supported.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div>
+            <div class="section-kicker">Download</div>
+            <h2>Alex for Windows</h2>
+            <p>Current version: <b><span data-version>3.5.16</span></b>. On launch, Alex checks for updates and installs the new version before you sign in.</p>
+            <div class="download-actions">
+              <a class="btn btn-primary" data-download href="#download">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+                Download Alex.exe
+              </a>
+              <a class="small-link" data-releases href="https://github.com/" target="_blank" rel="noopener">All releases on GitHub</a>
+            </div>
+            <p class="spec-note" style="margin-top:16px;">The file is downloaded from GitHub Releases. If Windows SmartScreen warns you when launching a new app for the first time, click “More info” → “Run anyway”.</p>
+          </div>
+          <div class="spec-list">
+            <div class="spec-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span><b>Windows 10 / 11</b> (64-bit)</span></div>
+            <div class="spec-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg><span><b>~276 MB</b>, single Alex.exe file</span></div>
+            <div class="spec-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span><b>Microphone</b> for voice commands</span></div>
+            <div class="spec-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span><b>Internet</b> for questions, weather and music</span></div>
+            <div class="spec-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 2.9 7.9 7 10 4.1-2.1 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Updates</b> are checked at launch</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker">Support</div>
+          <h2>Found a bug or have an idea?</h2>
+          <p>Get in touch and we will help you sort it out or consider your suggestion.</p>
+        </div>
+        <div class="support-grid">
+          <article class="support-card reveal">
+            <div class="support-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 4-9 16-2-7-7-2 18-7Z"/></svg></div>
+            <div>
+              <h3>Telegram support bot</h3>
+              <p>Describe a problem or share an idea right in the bot. You can attach a screenshot and view your ticket history.</p>
+              <a class="support-link" data-telegram href="https://t.me/JarvisTechSupportBot" target="_blank" rel="noopener">Open the bot in Telegram</a>
+            </div>
+          </article>
+          <article class="support-card reveal">
+            <div class="support-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div>
+            <div>
+              <h3>Work email</h3>
+              <p>If Telegram is not convenient, email us. Please include your Alex version and describe what happened.</p>
+              <a class="support-link" data-email href="mailto:alex.assistant.official.ai@gmail.com">alex.assistant.official.ai@gmail.com</a>
+            </div>
+          </article>
+        </div>
+        <p class="support-muted">Confirmation emails are sent from our work Gmail. If you do not see the email in your Inbox, check the Spam folder and mark the sender as trusted.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../assets/logo.png" alt="">
+        <span>Alex - voice assistant for Windows</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#support">Support</a>
+        <a href="../index.html" lang="ru">Русский</a>
+      </div>
+      <div class="footer-meta">© <span data-year>2026</span> Alex · Version <span data-version>3.5.16</span></div>
+    </div>
+  </footer>
+
+  <script src="../config.js"></script>
+  <script src="../app.js" defer data-base=".."></script>
+</body>
+</html>
