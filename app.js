@@ -23,11 +23,6 @@
   if (cfg.telegramBot) {
     setAttrAll("[data-telegram]", "href", "https://t.me/" + encodeURIComponent(cfg.telegramBot));
   }
-  if (cfg.supportEmail) {
-    setAttrAll("[data-email]", "href", "mailto:" + cfg.supportEmail);
-    setTextAll("[data-email]", cfg.supportEmail);
-  }
-
   // Актуальная версия и размер из updates/latest.json.
   fetch(base + "/updates/latest.json", { cache: "no-store" })
     .then((r) => (r.ok ? r.json() : null))
